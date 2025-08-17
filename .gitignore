@@ -1,0 +1,20 @@
+# Package builds
+pkg/
+src/
+*.pkg.tar.zst
+*.pkg.tar.xz
+*.tar.gz
+*.tar.xz
+*.tar.bz2
+*.zip
+
+
+# ignore ALL .log files
+*.log
+
+# ignore ALL files in ANY directory named temp
+temp/
+
+# Backup files
+*~
+*.bak
